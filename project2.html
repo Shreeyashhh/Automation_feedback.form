@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title> Feedback Form </title>
+  <link rel="stylesheet" href="project2.css" />
+</head>
+<body>
+  <div class="container">
+
+    <!-- Wizard Form Section -->
+    <div id="form-container">
+      <h1> Feedback Form </h1>
+      
+    </div>
+
+    <div class="controls">
+      <button id="prev-btn" disabled>⬅ Previous</button>
+      <button id="next-btn">Next ➡</button>
+      <button id="submit-all" style="display:none;">Submit All</button>
+      <button id="reset-all">Reset</button>
+    </div>
+
+    <div id="status" aria-live="polite"></div>
+
+    <!-- Success Dialog -->
+    <div id="success-dialog">
+      <h1>🎉 Feedback Submitted!</h1>
+      <p>Thank you for filling out the demo form.<br>(Just for fun 😅)</p>
+      <button id="go-back">Go Back</button>
+    </div>
+
+  </div>
+
+  <script src="project2.js"></script>
+</body>
+</html>
